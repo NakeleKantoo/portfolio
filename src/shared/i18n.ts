@@ -36,7 +36,7 @@ export const copy: Record<Lang, Copy> = {
     description:
       'Portfólio de Leonna Tomás Viegas: linguagens de programação, backend e infraestrutura. Tucano, Manilha e Economias.',
     kicker: 'caderno de projetos · vol. 1',
-    subtitle: 'Ciência da Computação, 7º período · compiladores, backend e infraestrutura.',
+    subtitle: 'Ciência da Computação, 7º período Compiladores, backend e infraestrutura.',
     strip:
       'nakelekantoo ✶ portfólio ✶ tiragem única ✶ 2026 ✶ impresso em casa ✶ sem fins lucrativos ✶',
     stampTop: 'portfólio',
@@ -58,10 +58,10 @@ export const copy: Record<Lang, Copy> = {
     footer: {
       labels: ['contato', 'esta página', 'letra miúda'],
       thisPage:
-        'Escrita à mão em React, Vite e Tailwind. O grão do papel é um SVG, as fontes são da Google (OFL) e não existe uma única imagem no layout.',
+        'Escrita à mão em React, Vite e Tailwind. O grão do papel é um SVG, as fontes são da Google (OFL).',
       smallPrint:
-        'Sem cookies, sem analytics, sem banner. Feita no Arch, entre uma xícara e outra. Se quiser conversar sobre linguagem, servidor ou jogo de carta, é só escrever.',
-      signature: (age) => `obrigada por ler até o fim — leonna, ${age} anos`,
+        'Sem cookies, sem analytics, sem banner. Se quiser conversar, só mandar mensagem.',
+      signature: () => `obrigada por ler até o fim`,
       copyright: (year) => `© ${year} Leonna Tomás Viegas · tiragem única`,
       codeLink: 'código no github',
     },
@@ -72,7 +72,7 @@ export const copy: Record<Lang, Copy> = {
     description:
       'Portfolio of Leonna Tomás Viegas: programming languages, backend and infrastructure. Tucano, Manilha and Economias.',
     kicker: 'project notebook · vol. 1',
-    subtitle: 'Computer Science, 7th semester · compilers, backend and infrastructure.',
+    subtitle: 'Computer Science, 7th semester Compilers, backend and infrastructure.',
     strip: 'nakelekantoo ✶ portfolio ✶ single print run ✶ 2026 ✶ printed at home ✶ non-profit ✶',
     stampTop: 'portfolio',
     stampBottom: '2026',
@@ -93,10 +93,10 @@ export const copy: Record<Lang, Copy> = {
     footer: {
       labels: ['contact', 'this page', 'fine print'],
       thisPage:
-        'Handwritten in React, Vite and Tailwind. The paper grain is an SVG, the fonts are Google (OFL) and there is not a single layout image.',
+        'Handwritten in React, Vite and Tailwind. The paper grain is an SVG, the fonts are Google (OFL).',
       smallPrint:
-        'No cookies, no analytics, no banner. Made on Arch, between two cups of coffee. If you want to talk about languages, servers or card games, just write.',
-      signature: (age) => `thanks for reading to the end — leonna, ${age} years old`,
+        'No cookies, no analytics, no banner. If you wanna talk to me, shoot me a text.',
+      signature: (age) => `thanks for reading to the end`,
       copyright: (year) => `© ${year} Leonna Tomás Viegas · single print run`,
       codeLink: 'code on github',
     },
