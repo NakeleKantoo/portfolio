@@ -48,7 +48,7 @@ export const copy: Record<Lang, Copy> = {
     sections: { about: 'Sobre', projects: 'Projetos selecionados', end: 'Fim da tiragem' },
     note: (age) => `${age} anos, Arch Linux, Lua e café demais. bleeeeh.`,
     about: [
-      'Estudante de Ciência da Computação em Ipatinga. Trabalho com backend e infraestrutura: APIs, automação do que é chato de fazer à mão e servidores que eu mesma administro — este domínio roda em Apache, numa máquina minha. O Tucano, uma linguagem de programação para ensinar adolescentes, é meu projeto de extensão e TCC.',
+      'Estudante de Ciência da Computação em Ipatinga. Trabalho como suporte técnico N1 na Triade Fibra, em Ipatinga (MG). Também mexo com backend e infraestrutura: APIs, automação do que é chato de fazer à mão e servidores que eu mesma administro — este domínio roda em Apache, numa máquina minha. O Tucano, uma linguagem de programação para ensinar adolescentes, é meu projeto de extensão e TCC.',
       'Já passei por um estágio de desenvolvimento em C# com integração SAP. No tempo livre escrevo linguagem de programação, faço jogos de carta e construo ferramentas para mim mesma. Se elas servirem para você também, melhor ainda.',
     ],
     ticket: {
@@ -83,7 +83,7 @@ export const copy: Record<Lang, Copy> = {
     sections: { about: 'About', projects: 'Selected projects', end: 'End of the run' },
     note: (age) => `${age}, Arch Linux, Lua and too much coffee. bleeeeh.`,
     about: [
-      'Computer Science student in Ipatinga, Brazil. I work on backend and infrastructure: APIs, automating what is boring to do by hand and servers I run myself — this domain is served by Apache on a machine of mine. Tucano, a programming language for teaching teenagers, is my extension project and thesis.',
+      'Computer Science student in Ipatinga, Brazil. I work as N1 technical support at Triade Fibra, in Ipatinga (MG). I also work on backend and infrastructure: APIs, automating what is boring to do by hand and servers I run myself — this domain is served by Apache on a machine of mine. Tucano, a programming language for teaching teenagers, is my extension project and thesis.',
       'I did an internship in C# development with SAP integration. In my free time I write programming languages, make card games and build tools for myself. If they help you too, even better.',
     ],
     ticket: {
